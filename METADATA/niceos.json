@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:selinuxproject:selinux:*:*:*:*:*:*:*:*",
+      "reason": "github SELinuxProject/selinux"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libsepol:libsepol:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "pkgconfig(libsepol)"
+    ],
+    "Requires": [
+      "libsepol = 3.8.1-1",
+      "libsepol-devel(x86-64) = 3.8.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libsepol@3.8.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "07203d9e56dcf2f7ee6e8a110052715057fc7966c7f5ee978a654f395a681959",
+  "metadata_format": 2,
+  "package_dir": "libsepol",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libsepol.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libsepol-3.8.1.tar.gz",
+        "gost12": "65db4393f76f552e4d2ba53b7f7d35827397537be7cbf361ef12d26f3818bd44",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libsepol-3.8.1.tar.gz",
+        "remote_url": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/libsepol-3.8.1.tar.gz",
+        "sha256": "0e78705305f955abd4c0654d37a5477ee26349ab74db9e2b03a7868897ae1ddf",
+        "size": 513830,
+        "token": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/libsepol-3.8.1.tar.gz",
+        "wanted": "libsepol-3.8.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.8.1-1",
+    "gost12": "26a9d41ddbc5f1304f1882f4149b2941a01e7e072fa5f51e0259735ddcf28703",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "libsepol",
+    "preprocessed_sha256": "027298fa70ee34215cb3df68e770fe7d19a3318c35f180822411e16543962e15",
+    "release": "1",
+    "sha256": "783e084f19a54c7df47ee3009e8e9754e85bc65faa7b852e332aa6a7a746793f",
+    "summary": "Library for working with SELinux security policies",
+    "url": "http://www.selinuxproject.org",
+    "version": "3.8.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "SELinuxProject/selinux"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.selinuxproject.org"
+    ]
+  }
+}

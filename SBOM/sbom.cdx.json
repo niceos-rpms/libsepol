@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.selinuxproject.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libsepol",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libsepol"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "783e084f19a54c7df47ee3009e8e9754e85bc65faa7b852e332aa6a7a746793f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "07203d9e56dcf2f7ee6e8a110052715057fc7966c7f5ee978a654f395a681959"
+        }
+      ],
+      "purl": "pkg:rpm/libsepol@3.8.1-1",
+      "type": "library",
+      "version": "3.8.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0e78705305f955abd4c0654d37a5477ee26349ab74db9e2b03a7868897ae1ddf"
+        }
+      ],
+      "name": "libsepol-3.8.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/libsepol-3.8.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libsepol-3.8.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.selinuxproject.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libsepol",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libsepol"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "783e084f19a54c7df47ee3009e8e9754e85bc65faa7b852e332aa6a7a746793f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "07203d9e56dcf2f7ee6e8a110052715057fc7966c7f5ee978a654f395a681959"
+        }
+      ],
+      "purl": "pkg:rpm/libsepol@3.8.1-1",
+      "type": "library",
+      "version": "3.8.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

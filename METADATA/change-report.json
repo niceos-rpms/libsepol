@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libsepol",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.8.1-1",
+        "old": "3.8.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libsepol",
+        "old": "libsepol"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.8.1",
+        "old": "3.8.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libsepol-3.8.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "783e084f19a54c7df47ee3009e8e9754e85bc65faa7b852e332aa6a7a746793f",
+      "exists_in_core": true,
+      "new_sha256": "783e084f19a54c7df47ee3009e8e9754e85bc65faa7b852e332aa6a7a746793f",
+      "old_lock_sha256": "783e084f19a54c7df47ee3009e8e9754e85bc65faa7b852e332aa6a7a746793f"
+    },
+    "spec_file": "libsepol.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libsepol",
+  "run_id": "20260427T175349Z"
+}
